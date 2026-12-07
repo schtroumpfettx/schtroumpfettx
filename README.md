@@ -7,9 +7,9 @@
 *Cybersecurity engineer — critical technology security and digital sovereignty*
 
 ![Cybersécurité](https://img.shields.io/badge/cybers%C3%A9curit%C3%A9-E0508F?style=flat-square)
-![Post-quantique](https://img.shields.io/badge/post--quantique-0F1113?style=flat-square)
-![IA de confiance](https://img.shields.io/badge/IA%20de%20confiance-2A2F34?style=flat-square)
-![Souveraineté](https://img.shields.io/badge/souverainet%C3%A9-59616A?style=flat-square)
+![Post-quantique](https://img.shields.io/badge/post--quantique-7FD1A8?style=flat-square)
+![IA de confiance](https://img.shields.io/badge/IA%20de%20confiance-59616A?style=flat-square)
+![Souveraineté](https://img.shields.io/badge/souverainet%C3%A9-8E979F?style=flat-square)
 
 ### Domaines
 
